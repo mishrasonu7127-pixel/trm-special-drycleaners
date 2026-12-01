@@ -1,1 +1,103 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRM SPECIAL DRYCLEANERS | Premium Cleaning</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#080808;color:white;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #bd9b52}
+.logo{color:#d8b66b;font-size:22px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{text-align:center;padding:100px 20px;background:linear-gradient(#0009,#000b),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1400') center/cover}
+.hero h1{font-size:42px;color:#e0bd70;margin-bottom:18px}
+.hero p{font-size:17px;line-height:1.7;margin-bottom:25px}
+.btn{background:#d8b66b;color:#080808;padding:14px 25px;text-decoration:none;border-radius:5px;font-weight:bold;display:inline-block}
+section{padding:65px 7%;text-align:center}
+h2{color:#d8b66b;font-size:30px;margin-bottom:30px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.service{background:#171717;padding:30px 20px;border:1px solid #66512d;border-radius:10px}
+.service h3{color:#e0bd70;margin-bottom:12px}
+.service p{line-height:1.6;color:#ccc}
+.about p{line-height:1.8;color:#ccc;max-width:750px;margin:auto}
+form{max-width:500px;margin:auto;display:grid;gap:15px}
+input,select,textarea{padding:15px;background:#171717;color:white;border:1px solid #a88a4b;border-radius:5px;width:100%;font-size:15px}
+button{border:none;cursor:pointer;font-size:16px}
+footer{padding:30px;text-align:center;background:#171717;color:#aaa}
+footer span{color:#d8b66b}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">TRM SPECIAL DRYCLEANERS</div>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#booking">Booking</a></nav>
+</header>
+
+<div class="hero">
+<h1>PREMIUM CLEANING SERVICES</h1>
+<p>Professional Sofa, Carpet & Mattress Cleaning<br>
+Delhi | Gurgaon | Noida</p>
+<a class="btn" href="#booking">BOOK YOUR SERVICE</a>
+</div>
+
+<section id="services">
+<h2>OUR PREMIUM SERVICES</h2>
+<div class="services">
+<div class="service"><h3>SOFA CLEANING</h3><p>Professional sofa cleaning to refresh your furniture and remove everyday dirt.</p></div>
+<div class="service"><h3>CARPET CLEANING</h3><p>Deep carpet cleaning for a fresh and clean home.</p></div>
+<div class="service"><h3>MATTRESS CLEANING</h3><p>Professional mattress cleaning for a cleaner sleeping space.</p></div>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>WHY CHOOSE TRM?</h2>
+<p>TRM SPECIAL DRYCLEANERS provides professional home cleaning services with a focus on quality, convenience and customer satisfaction. Book your cleaning service with us today.</p>
+</section>
+
+<section id="booking">
+<h2>BOOK YOUR CLEANING SERVICE</h2>
+<form onsubmit="sendBooking(event)">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" type="tel" placeholder="Your Mobile Number" required>
+<select id="service" required>
+<option value="">Select Service</option>
+<option>Sofa Cleaning</option>
+<option>Carpet Cleaning</option>
+<option>Mattress Cleaning</option>
+</select>
+<input id="location" placeholder="Your Location / Area" required>
+<textarea id="details" placeholder="Additional Details"></textarea>
+<button class="btn" type="submit">BOOK ON WHATSAPP</button>
+</form>
+</section>
+
+<footer>
+<p>TRM SPECIAL DRYCLEANERS</p>
+<p>Delhi | Gurgaon | Noida</p>
+<p>WhatsApp: <span>8750583690</span></p>
+<p>© 2026 TRM SPECIAL DRYCLEANERS</p>
+</footer>
+
+<script>
+function sendBooking(e){
+e.preventDefault();
+let n=document.getElementById('name').value;
+let p=document.getElementById('phone').value;
+let s=document.getElementById('service').value;
+let l=document.getElementById('location').value;
+let d=document.getElementById('details').value;
+let msg=`New Booking - TRM SPECIAL DRYCLEANERS
+Name: ${n}
+Customer Phone: ${p}
+Service: ${s}
+Location: ${l}
+Details: ${d}`;
+window.open('https://wa.me/918750583690?text='+encodeURIComponent(msg),'_blank');
+}
+</script>
+</body>
+</html>
+
